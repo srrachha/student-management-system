@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Management System - Manage students, courses, grades, and attendance efficiently">
+  <title>Student Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="material-icons-round logo-icon">school</span>
+      <h1>SMS</h1>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-page="dashboard" id="nav-dashboard">
+        <span class="material-icons-round">dashboard</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item" data-page="students" id="nav-students">
+        <span class="material-icons-round">people</span>
+        <span>Students</span>
+      </a>
+      <a href="#" class="nav-item" data-page="courses" id="nav-courses">
+        <span class="material-icons-round">menu_book</span>
+        <span>Courses</span>
+      </a>
+      <a href="#" class="nav-item" data-page="enrollments" id="nav-enrollments">
+        <span class="material-icons-round">how_to_reg</span>
+        <span>Enrollments</span>
+      </a>
+      <a href="#" class="nav-item" data-page="grades" id="nav-grades">
+        <span class="material-icons-round">grading</span>
+        <span>Grades</span>
+      </a>
+      <a href="#" class="nav-item" data-page="attendance" id="nav-attendance">
+        <span class="material-icons-round">fact_check</span>
+        <span>Attendance</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="material-icons-round">info</span>
+      <span>v1.0.0</span>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="top-bar">
+      <button class="menu-toggle" id="menu-toggle">
+        <span class="material-icons-round">menu</span>
+      </button>
+      <h2 id="page-title">Dashboard</h2>
+      <div class="top-bar-actions">
+        <span class="current-date" id="current-date"></span>
+      </div>
+    </header>
+
+    <div class="content-area" id="content-area">
+      <!-- Dynamic content renders here -->
+    </div>
+  </main>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <h3 id="modal-title">Title</h3>
+        <button class="modal-close" id="modal-close">
+          <span class="material-icons-round">close</span>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Dynamic form content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
